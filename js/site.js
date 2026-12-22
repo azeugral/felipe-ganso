@@ -14,7 +14,7 @@ async function troca(){
   if(!visivel||document.hidden||ocupado)return;ocupado=true;
   const c=caixas[vez++%caixas.length];
   if(await prepara(c)){
-    const o={duration:950,easing:'cubic-bezier(.5,.02,.2,1)',fill:'forwards'};
+    const o={duration:1300,easing:'cubic-bezier(.5,.02,.2,1)',fill:'forwards'};
     c.f.style.zIndex=2;c.t.style.zIndex=1;
     const b=c.t.animate([{transform:'translateY(-3%) scale(.94)',opacity:.35},{transform:'none',opacity:1}],{...o,easing:ez});
     const a=c.f.animate([{transform:'none',opacity:1},{transform:'rotateX(-52deg) translateY(4%)',opacity:1,offset:.6},{transform:'rotateX(-86deg) translateY(8%)',opacity:0}],o);
